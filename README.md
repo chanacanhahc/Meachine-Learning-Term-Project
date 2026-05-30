@@ -95,5 +95,5 @@ KAGGLE_KEY      = "본인_API_키"
 
 ## AI 활용 고지
 
-본 프로젝트의 소스 코드 작성, 필요 파일 작성, 출력 결과 이미지 생성, 의학 정보 탐색에
-Claude(Anthropic), ChatGPT(OpenAI)를 활용하였습니다.
+본 프로젝트의 Python 소스 코드 작성에 Claude Code(Anthropic)를 사용했고, 
+필요 파일 초안 작성, 실험 결과 이미지 생성, 의학정보 탐색 및 레퍼런스 탐색, 프레젠테이션 슬라이드 초안 작성에 Claude(Anthropic), ChatGPT(OpenAI)를 활용하였습니다.
